@@ -1,0 +1,74 @@
+### Exercise 2: Role-Based Mentoring and Feedback
+
+**Objective:** Use role-based prompts for personalized feedback.
+
+1. Ask the model to act as a **coding mentor**.
+```
+Alright, aspiring developer! What's on your mind today? Are you wrestling with a tricky bug, trying to wrap your head around a new concept, or perhaps just looking for some direction on your next project? Let me know how I can best help you grow!
+```
+
+2. Provide a simple piece of code (e.g., a Python function with a bug).
+```
+Prompt:
+print(Hello, World!)  
+
+Response:
+Hello, World!
+```
+
+3. Prompt the model: _"Act as a mentor reviewing this code. Provide corrections and explain improvements."_
+```
+Prompt:
+print(Hello, World!)  
+Act as a mentor reviewing this code. Provide corrections and explain improvements.
+
+Response:
+Hey there! Great start with your first line of code – printing "Hello, World!" is a classic for a reason! It's the perfect way to get familiar with a language's basic output.
+
+Let's take a look at your code:
+
+``python
+print(Hello, World!)
+``
+
+You're very close! The core idea is absolutely right. The `print()` function is indeed what we use to display text on the screen.
+
+### The Correction
+
+The main thing we need to adjust here is how we tell the computer that `Hello, World!` is a piece of text (a "string") that we want it to display exactly as written, rather than trying to interpret it as a variable name or a command.
+
+Here's the corrected version:
+
+``python
+print("Hello, World!")
+``
+
+### Explanation and Improvement
+
+1.  **Quotes for Strings:**
+    *   In most programming languages, when you want to work with a sequence of characters (like words, sentences, or even just a single letter), you need to enclose them in either **single quotes (`'`)** or **double quotes (`"`)**. This tells the interpreter, "Hey, treat everything inside these quotes as literal text."
+    *   Without the quotes, the computer tries to interpret `Hello` and `World!` as variable names or keywords. Since `Hello` and `World!` haven't been defined as variables, it would typically result in a `NameError` (meaning it doesn't know what `Hello` or `World!` refers to).
+    *   Both `print('Hello, World!')` and `print("Hello, World!")` are perfectly valid and do the same thing. It's often a matter of personal preference or team style guides which one you use, but consistency is key!
+
+2.  **Clarity and Readability:**
+    *   Using quotes makes your code clearer not just for the computer, but for anyone (including future you!) reading it. It immediately signals that you're dealing with a string of text.
+
+### Why this matters:
+
+Understanding how to properly define strings is fundamental. You'll use them constantly for:
+*   Displaying messages to users.
+*   Storing names, addresses, and other textual data.
+*   Working with files and network communication.
+
+Keep up the great work! This is a super common first "gotcha," and now you've got it down. What's next on your coding journey?
+```
+
+4. Review the response and check if the role influences feedback style.
+```
+The role influence the response greatly.
+Without a role, when given the incorrect code snippet, the LLM just prints the statement.
+
+With the coding mentor role, the LLM explains what is a string ad how we characters and strings should be handled.
+
+This is a clear example that the role influence how the LLM interpret the prompt and generate the response.
+```

@@ -1,0 +1,152 @@
+### Exercise 3: Tone Variation with the Same Task
+
+**Objective:** Control tone and style with explicit instructions.
+
+1. Choose one task (e.g., _"Write an email inviting a candidate to an interview"_).
+```
+Write an explaination about what "" and '' are for in python.
+```
+
+2. Write two prompts:
+   - One for a **friendly tone**
+```
+Prompt: Write an explaination in a friendly tone about what "" and '' are for in python.
+
+Response:
+Hey there! Great question!
+
+In Python, both `"` (double quotes) and `'` (single quotes) are used for the exact same purpose: **to define strings**.
+
+Think of them as two different kinds of wrappers for your text.
+
+``python
+# Using double quotes
+my_name = "Alice"
+
+# Using single quotes
+my_city = 'New York'
+
+# Both are perfectly valid strings!
+print(my_name)
+print(my_city)
+``
+
+The cool thing is, for most everyday use, they do *exactly* the same job!
+
+### So, why have both if they do the same thing?
+
+This is where they become super handy! The main reason Python gives you both options is for **convenience and readability**, especially when your string itself contains a quote.
+
+1.  **When your string contains an apostrophe (single quote):**
+    If you want to include an apostrophe in your string, it's much cleaner to wrap the whole string in double quotes. This way, Python knows the apostrophe inside is part of the text, not the end of the string.
+
+    ``python
+    # Good: Python knows the apostrophe is part of "It's"
+    message = "It's a beautiful day!"
+    print(message)
+
+    # Bad: This would cause an error because Python thinks the string ends after "It"
+    # message = 'It's a beautiful day!'
+    ``
+
+2.  **When your string contains a quotation mark (double quote):**
+    Similarly, if your string needs to include a double quote (like someone speaking), it's easier to wrap the whole thing in single quotes.
+
+    ``python
+    # Good: Python knows the double quotes are part of the speech
+    quote = 'He said, "Hello there!"'
+    print(quote)
+
+    # Bad: This would cause an error because Python thinks the string ends after "He said,"
+    # quote = "He said, "Hello there!""
+    ``
+
+    *You *can* use a backslash (`\`) to "escape" a quote if you absolutely need to use the same type of quote inside your string, but it makes the code a bit less readable:*
+    ``python
+    # This works, but is a bit clunkier
+    message = 'It\'s a beautiful day!'
+    quote = "He said, \"Hello there!\""
+    ``
+    Using the *other* type of quote avoids this backslash mess!
+
+### Consistency and Style
+
+Beyond those specific cases, it's mostly a style choice. Many Python developers pick one (e.g., single quotes for simple strings) and stick with it for consistency throughout their code. The important thing is that both are equally valid for defining strings.
+
+### A Quick Note on Triple Quotes (`"""` or `'''`)
+
+While we're talking about quotes, you'll also see triple quotes (`"""` or `'''`). These are special because they allow you to create **multi-line strings** and are commonly used for **docstrings** (documentation for functions, classes, and modules).
+
+``python
+long_description = """
+This is a very long string
+that spans multiple lines.
+It's great for descriptions!
+"""
+print(long_description)
+``
+
+So, in a nutshell: `"` and `'` are interchangeable for defining strings, and having both gives you a convenient way to include the *other* type of quote directly in your text without needing extra escape characters.
+
+Hope this helps clear things up!
+
+```
+
+   - One for a **professional tone**
+```
+Prompt: Write an explaination in a professional tone about what "" and '' are for in python.
+
+Response:
+In Python, both `""` (double quotes) and `''` (single quotes) serve as **delimiters for string literals**. They are used to define sequences of characters, which are a fundamental data type for representing text.
+
+Here's a breakdown of their purpose and usage:
+
+1.  **Defining String Literals:**
+    *   Both `""` and `''` are functionally equivalent for creating simple strings. For example:
+        ``python
+        name_double = "Alice"
+        name_single = 'Bob'
+        message = "Hello, world!"
+        greeting = 'Good morning!'
+        ``
+    *   Python treats `name_double` and `name_single` identically in terms of their data type and value.
+
+2.  **Handling Quotes Within Strings (The Primary Practical Difference):**
+    *   The main reason Python provides both options is to simplify string creation when the string itself needs to contain a quote character.
+    *   **If your string contains a single quote (`'`):** It's often more convenient to enclose the entire string in double quotes (`"`). This avoids the need to "escape" the inner single quote with a backslash (`\`).
+        ``python
+        # Preferred:
+        phrase1 = "He said, 'Hello!'"
+
+        # Less readable, but also valid:
+        phrase2 = 'He said, \'Hello!\''
+        ``
+    *   **If your string contains a double quote (`"`):** Conversely, it's often more convenient to enclose the entire string in single quotes (`'`).
+        ``python
+        # Preferred:
+        quote1 = 'The book was titled "Python for Beginners".'
+
+        # Less readable, but also valid:
+        quote2 = "The book was titled \"Python for Beginners\"."
+        ``
+
+3.  **Readability and Consistency (Style Guides):**
+    *   While functionally identical, many Python style guides, most notably **PEP 8 (the official style guide for Python code)**, recommend using single quotes (`''`) for simple strings that do not contain single quotes. This is often a matter of aesthetic preference and consistency across a codebase.
+    *   Adhering to a consistent style improves code readability and maintainability, especially in collaborative environments.
+
+4.  **Triple Quotes (`"""` or `'''`) for Multi-line Strings and Docstrings:**
+    *   It's worth noting that Python also supports triple single quotes (`'''`) and triple double quotes (`"""`). These are used for:
+        *   **Multi-line strings:** Strings that span multiple lines without needing explicit newline characters (`\n`).
+        *   **Docstrings:** Special strings used to document modules, classes, functions, and methods. PEP 8 specifically recommends using triple double quotes (`"""`) for docstrings.
+
+In summary, `""` and `''` are interchangeable for defining basic string literals in Python. Their primary utility lies in providing syntactic flexibility to enhance readability and avoid character escaping when the string content itself includes quote characters. Adhering to a consistent style, often guided by PEP 8, is a best practice for professional Python development.
+```
+
+3. Compare the outputs and note how the tone changes while the content stays consistent.
+```
+In the friendly tone, the writing is more energetic, casual and short.
+
+In the professional tone, the writing is more structured and focused.
+
+I feel the examples given in code snippet is also more cherrier in the friendly tone.
+```
